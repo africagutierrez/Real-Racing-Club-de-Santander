@@ -1,0 +1,10 @@
+body {
+  background-position: center top;
+  background-color: #005200;
+  background-image: url(../Im%C3%A1genes/escudo-del-real-racing-club-de-santander_2.png);
+}
+p {
+  border-style: none;
+  border-color: #66ff99;
+  background-color: #ffffcc;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Historia del Racing de Santander</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: green;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #222;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 10px;
+      text-decoration: none;
+    }
+    section {
+      padding: 20px;
+      background: white;
+      margin: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Real Racing Club de Santander</h1>
+  <p>Historia completa del club</p>
+</header>
+
+<nav>
+  <a href="#historia">Historia</a>
+  <a href="#jugadores">Jugadores</a>
+  <a href="#estadio">Estadio</a>
+</nav>
+
+<section id="historia">
+  <h2>Historia</h2>
+  <p>El Racing fue fundado en 1913...</p>
+</section>
+
+<section id="jugadores">
+  <h2>Jugadores históricos</h2>
+  <p>Algunos de los más importantes...</p>
+</section>
+
+<section id="estadio">
+  <h2>El Sardinero</h2>
+  <p>El estadio del Racing...</p>
+</section>
+
+</body>
+</html>

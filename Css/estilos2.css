@@ -1,0 +1,12 @@
+body {
+  background-repeat: repeat;
+  background-position:  center center;
+  background-color: #003300;
+  background-image: url(../Im%C3%A1genes/escudo%20pagina%20oficial.png);
+  list-style-position: outside;
+  color: white;
+}
+h1 {
+  border-color: #005700;
+  text-decoration: underline;
+}
